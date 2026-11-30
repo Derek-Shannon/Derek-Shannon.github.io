@@ -1,0 +1,251 @@
+[
+  {
+    "url": "/Augmented-Reality-Stream-Table/",
+    "slug": "Augmented-Reality-Stream-Table",
+    "title": "Augmented Reality Stream Table",
+    "date": "2025-8 to 2026-10",
+    "popularity": 98,
+    "tier": "gold",
+    "featured": true,
+    "inProgress": false,
+    "categories": [
+      "Hardware",
+      "Software"
+    ],
+    "tags": [
+      {
+        "name": "C++"
+      },
+      {
+        "name": "Linux"
+      },
+      {
+        "name": "Microcontroller"
+      },
+      {
+        "name": "Fusion360"
+      }
+    ],
+    "thumbnail": "./assets/projects/ARST/ARST-Overview.jpg",
+    "summary": "A live augmented reality system that transforms flowing sand and water into an interactive topographic simulation.",
+    "githubUrl": "https://github.com/Derek-Shannon/AR-Stream-Table",
+    "media": [
+      {
+        "type": "video",
+        "src": "./assets/projects/ARST/ARST-Video.mp4",
+        "caption": "Design Expo: Completed Live Demo",
+        "autoplay": true,
+        "muted": true,
+        "loop": true,
+        "controls": false
+      },
+      {
+        "type": "image",
+        "src": "./assets/projects/ARST/ARST-Output.png",
+        "caption": "Live output of the projection on stream table sand"
+      }
+    ],
+    "sections": {
+      "overview": "A custom automotive digital instrument cluster built on a Raspberry Pi running headless Linux with an accelerated Qt/QML rendering pipeline. Designed to replace aging analog gauges by decoding live 500 kbps CAN bus telemetry directly from a GM P59 powertrain control module at a locked 60 FPS.",
+      "techStack": "C++17 backend daemon using Linux SocketCAN for non-blocking frame ingestion, lock-free ring buffers for thread-safe telemetry dispatch, Qt6 / QML hardware-accelerated UI, and Fusion 360 for the custom bezel and display mount.",
+      "architecture": "The MCP2515 SPI-to-CAN transceiver feeds raw arbitration IDs into a dedicated C++ reader thread. Decoded RPM, coolant temperature, oil pressure, and vehicle speed are published via Qt property bindings to a custom shader-backed QML gauge cluster.",
+      "challenges": "Eliminating frame jitter under heavy SPI bus contention and designing a clean power-management circuit to handle automotive ignition transients and graceful Linux shutdown on key-off."
+    }
+  },
+  {
+    "url": "/ModularSensorNode/",
+    "slug": "ModularSensorNode",
+    "title": "CNC & 3D-Printed Telemetry Enclosure",
+    "date": "2026-04 to 2026-08",
+    "popularity": 94,
+    "tier": "purple",
+    "featured": true,
+    "inProgress": false,
+    "categories": [
+      "Hardware",
+      "Team"
+    ],
+    "tags": [
+      {
+        "name": "Fusion"
+      },
+      {
+        "name": "C++"
+      },
+      {
+        "name": "PCB"
+      }
+    ],
+    "thumbnail": "./assets/projects/enclosure-thumb.jpg",
+    "summary": "Anodized aluminum & carbon-nylon enclosure with integrated copper thermal dissipation for field nodes.",
+    "githubUrl": "https://github.com/yourusername/modular-sensor-enclosure",
+    "media": [
+      {
+        "type": "image",
+        "src": "./assets/projects/enclosure-thumb.jpg",
+        "caption": "Machined aluminum top shell, PA12-CF base, custom PCB, and copper heatsink"
+      }
+    ],
+    "sections": {
+      "overview": "Senior collaborative hardware project pairing a custom 4-layer sensor carrier PCB with a hybrid CNC-machined 6061 aluminum and 3D-printed carbon-fiber nylon housing for rugged outdoor telemetry.",
+      "techStack": "Autodesk Fusion 360 (CAD/CAM toolpaths), KiCad 8 for PCB layout, and embedded C++ firmware running on an STM32 microcontroller with LoRaWAN packet transmission.",
+      "architecture": "The upper aluminum clamshell acts as a structural shield and thermal bridge, mating directly to the voltage regulator stage via a machined copper fin block while keeping RF antennas isolated in the polymer lower bay.",
+      "challenges": "Holding tight +/- 0.05 mm gasket tolerances between dissimilar materials (anodized aluminum and SLS/FDM polymer) across wide outdoor temperature swings."
+    }
+  },
+  {
+    "url": "/VectorDrift/",
+    "slug": "VectorDrift",
+    "title": "VectorDrift \u2014 2D Physics Arcade Engine",
+    "date": "2025-11 to 2026-02",
+    "popularity": 89,
+    "tier": "purple",
+    "featured": true,
+    "inProgress": false,
+    "categories": [
+      "Software"
+    ],
+    "tags": [
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Pygame"
+      },
+      {
+        "name": "Physics"
+      }
+    ],
+    "thumbnail": "./assets/projects/vectordrift-thumb.jpg",
+    "summary": "Custom impulse-based 2D rigid-body physics arcade game with neon particle trails and spatial hashing.",
+    "githubUrl": "https://github.com/yourusername/vectordrift-python",
+    "media": [
+      {
+        "type": "image",
+        "src": "./assets/projects/vectordrift-thumb.jpg",
+        "caption": "Live gameplay showing spatial-hashed asteroid collisions and thruster particle trails"
+      }
+    ],
+    "sections": {
+      "overview": "Built from scratch in Python without external physics engines to explore Separating Axis Theorem (SAT) collision detection, rotational inertia, and high-density GPU-blended particle emitters.",
+      "techStack": "Python 3.12, Pygame-CE, NumPy for vectorized particle updates, and a custom JSON level/wave scripting system.",
+      "architecture": "Uses a fixed-timestep accumulator (120 Hz physics tick decoupled from variable render FPS) and a uniform spatial hash grid to keep O(n) broad-phase collision checks fast even with 400+ active debris polygons.",
+      "challenges": "Preventing high-velocity tunneling on small projectiles and tuning angular impulse restitution so polygon collisions feel snappy rather than floaty."
+    }
+  },
+  {
+    "url": "/JavaPathfinder/",
+    "slug": "JavaPathfinder",
+    "title": "A* & Dijkstra Robotics Path Visualizer",
+    "date": "2025-05 to 2025-07",
+    "popularity": 76,
+    "tier": "blue",
+    "featured": false,
+    "inProgress": true,
+    "categories": [
+      "Software",
+      "Team"
+    ],
+    "tags": [
+      {
+        "name": "Java"
+      },
+      {
+        "name": "Algorithms"
+      }
+    ],
+    "thumbnail": "./assets/projects/vectordrift-thumb.jpg",
+    "summary": "Interactive grid solver comparing heuristic weights, diagonal smoothing, and dynamic obstacle replanning.",
+    "githubUrl": "https://github.com/yourusername/java-pathfinder",
+    "media": [
+      {
+        "type": "image",
+        "src": "./assets/projects/vectordrift-thumb.jpg",
+        "caption": "Algorithmic pathing benchmark visualization"
+      }
+    ],
+    "sections": {
+      "overview": "A lightweight desktop tool created to benchmark pathfinding heuristics for wheeled rover navigation, allowing real-time obstacle painting and step-by-step open/closed set inspection.",
+      "techStack": "Java 21, JavaFX Canvas API, and JUnit 5 for deterministic heuristic unit tests.",
+      "architecture": "Separates the priority-queue graph solver from the JavaFX animation timer via an immutable snapshot stream so solver speed can be measured independently of UI frame rate.",
+      "challenges": "Adding Theta* line-of-sight path smoothing without introducing corner-clipping near tight obstacle bottlenecks."
+    }
+  },
+  {
+    "url": "/ReactLinuxMonitor/",
+    "slug": "ReactLinuxMonitor",
+    "title": "Lightweight Linux Server Telemetry UI",
+    "date": "2025-02 to 2025-03",
+    "popularity": 71,
+    "tier": "blue",
+    "featured": false,
+    "inProgress": false,
+    "categories": [
+      "Software"
+    ],
+    "tags": [
+      {
+        "name": "React"
+      },
+      {
+        "name": "Linux"
+      },
+      {
+        "name": "TypeScript"
+      }
+    ],
+    "thumbnail": "./assets/projects/cluster-thumb.jpg",
+    "summary": "Minimalist dark-mode dashboard polling /proc stats over WebSockets for home-lab Linux nodes.",
+    "githubUrl": "https://github.com/yourusername/linux-telemetry-ui",
+    "media": [
+      {
+        "type": "image",
+        "src": "./assets/projects/cluster-thumb.jpg",
+        "caption": "Telemetry dashboard overview"
+      }
+    ],
+    "sections": {
+      "overview": "A compact web dashboard built to monitor CPU per-core load, NVMe temperatures, and systemd service health on self-hosted Linux boxes without heavy Prometheus/Grafana overhead.",
+      "techStack": "React, TypeScript, Tailwind CSS, and a tiny Go/Linux /proc reader agent.",
+      "architecture": "Streams compact binary-framed JSON diffs every 1000 ms to a ring-buffered sparkline state store in the browser.",
+      "challenges": "Keeping memory usage flat during 24+ hour open browser tabs by capping time-series buffers and throttling off-screen SVG redraws."
+    }
+  },
+  {
+    "url": "/StepperTester/",
+    "slug": "StepperTester",
+    "title": "Benchtop Stepper Motor Driver Jig",
+    "date": "2024-09 to 2024-10",
+    "popularity": 62,
+    "tier": "grey",
+    "featured": false,
+    "inProgress": false,
+    "categories": [
+      "Hardware"
+    ],
+    "tags": [
+      {
+        "name": "C++"
+      },
+      {
+        "name": "Fusion"
+      }
+    ],
+    "thumbnail": "./assets/projects/enclosure-thumb.jpg",
+    "summary": "Compact TMC2209 bench fixture for testing NEMA 17 torque curves and stallGuard thresholds.",
+    "githubUrl": "https://github.com/yourusername/stepper-bench-jig",
+    "media": [
+      {
+        "type": "image",
+        "src": "./assets/projects/enclosure-thumb.jpg",
+        "caption": "Hardware bench fixture assembly"
+      }
+    ],
+    "sections": {
+      "overview": "A quick utility jig built to characterize stepper motor current limits, microstepping resonance, and sensorless homing behavior before integrating motors into larger assemblies.",
+      "techStack": "PlatformIO (C++), ESP32, TMC2209 UART driver, and Fusion 360 for the 3D-printed DIN-rail mount.",
+      "architecture": "Uses hardware timer interrupts for jitter-free STEP pulse generation up to 150 kHz while reading driver diagnostic registers over half-duplex UART.",
+      "challenges": "Calibrating StallGuard4 sensitivity reliably across varying supply voltages (12V vs 24V)."
+    }
+  }
+]
